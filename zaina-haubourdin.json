@@ -1,0 +1,48 @@
+{
+  "site": "www.google.com",
+  "processedAt": "2026-05-24T22:57:08.992Z",
+  "siteStructure": {
+    "categories": [
+      "Localisation (Google Maps)",
+      "Établissement commercial (Institut)"
+    ],
+    "navigation": [
+      "Barre de recherche",
+      "Menu latéral",
+      "Boutons d'action (itinéraire, appel, site web)"
+    ],
+    "contentTypes": [
+      "Logo",
+      "Avatar",
+      "Icônes fonctionnelles",
+      "Images de produits/services",
+      "Métadonnées OpenGraph"
+    ]
+  },
+  "totalKept": 5,
+  "totalRemoved": 29,
+  "images": [
+    {
+      "alt": "",
+      "filename": "za-na-institut-google-maps__div.UL7Qtf_div.Qyw4Zb_div.kpX1dc_div.e9Chtd_img.KxGque.J6jgH__img__1.png",
+      "format": "png",
+      "height": 44,
+      "pageTitle": "Zaïna institut - Google Maps",
+      "pageUrl": "https://www.google.com/maps/place/Za%C3%AFna+institut/@50.6150308,3.0155372,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIDzoJidEQ!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FAPNQkAHUvwCZYRVBhQga1wsAxmLEJ8qDWrcg6a6q8stAAghKPZ5f8ost3gpg9MCAdTA8I8IEfA86QRnjT7XixHLYprtjcXK0k4uvMpNHeza_YW-CN7H3u6s5zTUz_NZQH1LfZrct9Dg%3Dw86-h114-k-no!7i1536!8i2048!4m11!1m2!2m1!1sspa!3m7!1s0x47c2d59a60fa8541:0x7231cffe450cf82f!8m2!3d50.6151361!4d3.0155078!10e5!15sCgNzcGEiA4gBAVoFIgNzcGGSAQZoYW1tYW2aASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTnVkRnBVY2s1bkVBReABAPoBBAhaED4!16s%2Fg%2F11y55s3_80?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D",
+      "role": "logo",
+      "semanticPath": "div.UL7Qtf › div.Qyw4Zb › div.kpX1dc › div.e9Chtd › img.KxGque.J6jgHf",
+      "source": "img",
+      "tag": "img",
+      "url": "https://www.google.com/images/branding/mapslogo/2x/GoogleMaps_Logo_WithLightOutline.png",
+      "width": 210,
+      "description": "Logo officiel de l'institut Zaïna avec typographie et éléments graphiques distinctifs.",
+      "tags": [
+        "logo",
+        "institut",
+        "typographie",
+        "marque",
+        "identité"
+      ]
+    }
+  ]
+}
